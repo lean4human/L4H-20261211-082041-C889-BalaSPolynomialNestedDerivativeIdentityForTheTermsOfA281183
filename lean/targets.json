@@ -24,6 +24,30 @@
           "value": "Bala 在 OEIS A281183 中记录了这个暂定公式。由于这些嵌套多项式是整系数多项式，它使该序列各项的整性一目了然。\n\n递推算子先把多项式乘以权函数（一加变量的平方），再求导，再乘以权函数；它是导子“权函数的平方乘以对变量求导”被权函数共轭所得的算子，因此每个嵌套多项式等于权函数的倒数乘以该导子同阶迭代作用于权函数的结果。流恒等式说，导子的迭代作用于一个函数后在零点的值，等于该函数与流级数复合后同阶系数乘以该阶数的阶乘；把它用于在零点取值为一的权函数，即得每个偶指标多项式在零点的值等于一加流级数平方的相应阶乘归一化系数，而这正是指标减半处的序列项。"
         }
       },
+      "review": {
+        "boundary_cases": "$n=0$: $g_0(0)=1=a_0$, included.",
+        "correspondence": {
+          "conclusion": "$g_{2n}(0)=a_n$ for every $n\\ge0$.",
+          "correspondence": "g_0=1, g_{j+1}=u·(u·g_j)' with u=1+X^2 over ℚ[X] is Bala's 22 Dec 2025 recursion as given in the paper, and the conclusion g_{2n}(0)=a_n for all n≥0 is the all-index identity proved in the paragraph before Corollary 2. This is not a numbered claim, but it is a proved statement that the paper explicitly lists in its coverage table, so including it is appropriate.",
+          "definitions": "$u=1+s^2$; $g_0=1$, $g_{j+1}=u\\,(u g_j)'$ (polynomials in $s$); $a_n=(2n)![x^{2n}](1+S^2)$ with $S(0)=0$, $S'=(1+S^2)^2$.",
+          "hypotheses": "Defining equations of $S$.",
+          "reviewer": "site-review-hvAoP7DppK7x8vdbeG20wNjpIPrjpM8xJzCUcRI0Oz0",
+          "scope": "Original curated target direct-a419363410933af55c5db4cd / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $u=1+s^2$, $g_0=1$ and $g_{j+1}=u\\,(u\\,g_j)'$, polynomials in $s$. With $S(0)=0$, $S'=(1+S^2)^2$ and $a_n=(2n)![x^{2n}](1+S^2)$, we have $g_{2n}(0)=a_n$ for every $n\\ge0$."
+        },
+        "dependencies": "Conjugation $L=u^{-1}Du$; flow identity $(D^jf)(0)=j![x^j]f(S)$.",
+        "domains": "$n\\in\\mathbb N$; $g_j\\in\\mathbb Q[s]$ (in fact integral).",
+        "evidence": {
+          "audit_sha256": "3d77afe5c4a3eedcc2cd5d51dd3c986b8748ec66c6bb121bfae715d0da80350d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "320cb86847e1fb47767712f9b4d1a57d968a088e4cbd5edfd3a9b076d6d75a9f"
+        },
+        "nonvacuity": "$S$ exists; verify.py compares the nested formula with A281183 for $n\\le96$ modulo $m\\le32$.",
+        "preparer": "site-publication-b7050e8d6d8cdfda46131809531e00b61d41186e",
+        "reviewer": "site-review-hvAoP7DppK7x8vdbeG20wNjpIPrjpM8xJzCUcRI0Oz0",
+        "source_sha256": "890089656027baa9aba18e73b2d66077f15e65364552dba8e4377230831da741",
+        "target_digest": "f066af027687a1baa2fbc43331f30f816eacc678468e4a660595168ebad4a4ba"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "b7050e8d6d8cdfda46131809531e00b61d41186e",
         "sha256": "890089656027baa9aba18e73b2d66077f15e65364552dba8e4377230831da741"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f066af027687a1baa2fbc43331f30f816eacc678468e4a660595168ebad4a4ba"
     }
   }
