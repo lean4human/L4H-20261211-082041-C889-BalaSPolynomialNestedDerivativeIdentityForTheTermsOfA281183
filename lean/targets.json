@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-082041-C889-BalaSPolynomialNestedDerivativeIdentityForTheTermsOfA281183",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $u=1+s^2$, $g_0=1$ and $g_{j+1}=u\\,(u\\,g_j)'$, polynomials in $s$. With $S(0)=0$, $S'=(1+S^2)^2$ and $a_n=(2n)![x^{2n}](1+S^2)$, we have $g_{2n}(0)=a_n$ for every $n\\ge0$.",
+          "title": "Bala's polynomial nested-derivative identity for the terms of A281183",
+          "value": "Bala recorded this tentative formula in OEIS A281183. It makes the integrality of the sequence terms visible, since the nested polynomials have integer coefficients.\n\nThe recursion operator, which multiplies a polynomial by the weight one plus the square of the variable, differentiates, and multiplies by the weight again, is the conjugate, by the weight, of the derivation equal to the square of the weight times differentiation in the variable, so each nested polynomial is the inverse of the weight times the iterate of that derivation of the same order applied to the weight. Applying the flow identity, which equates the value at zero of an iterate of the derivation applied to a function with the coefficient of the same order of that function composed with the flow series, multiplied by the factorial of the order, to the weight, which equals one at zero, shows that the value at zero of each even-indexed polynomial is the corresponding factorial-normalized coefficient of one plus the square of the flow series, which is the sequence term at half that index."
+        },
+        "zh": {
+          "statement": "令 $u=1+s^2$，$g_0=1$，$g_{j+1}=u\\,(u\\,g_j)'$（均为 $s$ 的多项式）。设 $S(0)=0$，$S'=(1+S^2)^2$，$a_n=(2n)![x^{2n}](1+S^2)$，则对每个 $n\\ge0$ 有 $g_{2n}(0)=a_n$。",
+          "title": "Bala 关于 A281183 各项的多项式嵌套导数恒等式",
+          "value": "Bala 在 OEIS A281183 中记录了这个暂定公式。由于这些嵌套多项式是整系数多项式，它使该序列各项的整性一目了然。\n\n递推算子先把多项式乘以权函数（一加变量的平方），再求导，再乘以权函数；它是导子“权函数的平方乘以对变量求导”被权函数共轭所得的算子，因此每个嵌套多项式等于权函数的倒数乘以该导子同阶迭代作用于权函数的结果。流恒等式说，导子的迭代作用于一个函数后在零点的值，等于该函数与流级数复合后同阶系数乘以该阶数的阶乘；把它用于在零点取值为一的权函数，即得每个偶指标多项式在零点的值等于一加流级数平方的相应阶乘归一化系数，而这正是指标减半处的序列项。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 199–200, 202–204",
+        "path": "README.md",
+        "prior_credit": "Proved by conjugation in this note (Ma and Zhang). It was previously proved by Lien-Hung Su (2026), Proposition 3.5. The formula was posed by Peter Bala (22 Dec 2025).",
+        "revision": "b7050e8d6d8cdfda46131809531e00b61d41186e",
+        "sha256": "890089656027baa9aba18e73b2d66077f15e65364552dba8e4377230831da741"
+      },
+      "state": "preparing",
+      "target_digest": "f066af027687a1baa2fbc43331f30f816eacc678468e4a660595168ebad4a4ba"
+    }
+  }
 }
